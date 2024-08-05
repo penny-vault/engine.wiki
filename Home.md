@@ -61,6 +61,7 @@ MACD(fast, slow)
 ## Universe 
 
 Risk_Universe = SPY WCMSX
+
 Protective_Universe = SP500 Russell-1000 Nasdaq-100
 
 ## Portfolio Construction
