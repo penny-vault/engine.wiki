@@ -55,7 +55,9 @@ type Indicator func(args ...Args) float64
 ## Indicators
 
 DualMomentum = ( price("30d") + price("3mo") + price("6mo") ) / 3 - price(EconomicIndicator = "dgs3mo")
+
 SMA(window) = window(3d) price
+
 MACD(fast, slow)
 
 ## Universe 
